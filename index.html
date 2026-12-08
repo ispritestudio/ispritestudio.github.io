@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iSprite Roblox Portfolio</title>
+<meta name="claude:search" content="A freelance Roblox developer portfolio for iSprite, organised by skill: maps and environments, character and trailer animation, thumbnails and icons, and game systems, each with prices, best work first, and two live games. A bright toy-brick styled page with galleries and contact links.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE confident, playful, a studio's shop window
+   IDEA a Roblox game page: baseplate green, yellow studs, big screenshots
+   LAYOUT hero with four skill doors; one section per skill, best work first, price in the header */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1511);--ink:light-dark(#121417,#eef3ee);--soft:light-dark(#f2f7f2,#18211a);--line:light-dark(#dde6dd,#2a352c);--mute:light-dark(#4a554c,#a9b8ab);--green:#22b04a;--deep:light-dark(#127a33,#5fd67f);--sun:#ffcf2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px}
+a{color:var(--deep)}img,video{max-width:100%;display:block}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:800;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:var(--bg)}
+.btn.y{background:var(--sun);border-color:#121417;color:#121417;box-shadow:0 4px 0 #121417}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding:10px max(5vw,16px)}
+.logo{font:700 22px Fredoka,sans-serif;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
+.stud{width:22px;height:22px;border-radius:6px;background:var(--green);box-shadow:inset 0 -4px 0 rgba(0,0,0,.18)}
+nav a.l{color:var(--ink);text-decoration:none;font-weight:600;padding:8px 0}
+
+.hero{background:var(--green);color:#fff}
+.hero h1{font-size:clamp(34px,5.4vw,58px);max-width:18ch}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);max-width:60ch;margin:14px 0 0;color:#eafff0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{background:rgba(0,0,0,.16);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font:700 clamp(24px,3vw,32px) Fredoka,sans-serif;color:var(--sun);white-space:nowrap}
+.stat span{font-size:14px;color:#eafff0}
+.pick{margin-top:30px}
+.pick p{font-weight:800;margin:0 0 12px}
+.doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.door{display:flex;flex-direction:column;text-decoration:none;color:#121417;background:#fff;border:3px solid #121417;border-radius:16px;overflow:hidden;box-shadow:0 6px 0 #121417;transition:transform .15s}
+.door:hover{transform:translateY(-3px)}
+.door img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#dff1ff}
+.door .fit{object-fit:contain}
+.door div{padding:10px 12px 12px}
+.door b{font:700 19px Fredoka,sans-serif;display:block}
+.door span{font-size:14px;color:#3d4a40}
+@media(max-width:900px){.hero .top{grid-template-columns:1fr}.doors{grid-template-columns:1fr 1fr}}
+
+.skill{scroll-margin-top:72px}
+.shead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}
+.shead .p{font:600 20px Fredoka,sans-serif;color:var(--deep);white-space:nowrap}
+.intro{color:var(--mute);max-width:66ch;margin:10px 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.facts li{background:var(--soft);border:2px solid var(--line);border-radius:10px;padding:4px 12px;font-weight:700;font-size:14px}
+.alt .facts li{background:var(--bg)}
+.grid{display:grid;gap:14px;margin-top:22px}
+.grid figure{margin:0}
+.grid img,.grid video{width:100%;border-radius:14px;border:2px solid var(--line);background:var(--soft);object-fit:cover}
+.grid .fit img{object-fit:contain;background:#dff1ff}
+.grid figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.g-map{grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr))}
+.g-map figure:first-child{grid-row:span 2}
+.g-map figure:first-child img{height:calc(100% - 28px)}
+.g-map img{aspect-ratio:4/3}
+.g-anim{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-anim img{aspect-ratio:4/5}
+.g-loop{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+.g-loop img,.g-loop video{aspect-ratio:1;background:#dff1ff}
+.g-loop .wide{grid-column:span 2}.g-loop .wide video{aspect-ratio:16/10}
+.g-sys{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g-sys img{aspect-ratio:16/10}
+.sub{font:600 18px Fredoka,sans-serif;margin:26px 0 0}
+.send{margin-top:18px;font-size:14px;color:var(--mute)}
+.send code{background:var(--soft);padding:2px 8px;border-radius:6px;font-weight:700;color:var(--ink)}
+@media(max-width:760px){.g-map{grid-template-columns:1fr 1fr;grid-template-rows:none}.g-map figure:first-child{grid-column:span 2;grid-row:auto}.g-map figure:first-child img{height:auto}.g-anim{grid-template-columns:1fr 1fr}.g-loop,.g-sys{grid-template-columns:1fr 1fr}}
+
+.thumbs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.55fr);gap:14px;margin-top:22px;align-items:start}
+.thumbs img{width:100%;border-radius:14px;border:2px solid var(--line)}
+@media(max-width:760px){.thumbs{grid-template-columns:1fr 1fr}.thumbs .ic{grid-column:span 2;max-width:240px}}
+
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.game{border:2px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.game img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.game div{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.game ul{margin:0;padding-left:20px;color:var(--mute)}
+.game .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:760px){.games{grid-template-columns:1fr}}
+
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;margin-bottom:16px}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:12px;background:var(--sun);color:#121417;display:grid;place-items:center;font:700 20px Fredoka,sans-serif}
+@media(max-width:760px){.how{grid-template-columns:1fr}}
+
+.contact{background:#121417;color:#fff}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.contact .btn{background:transparent;color:#fff;border-color:#fff}
+.contact .btn.y{background:var(--sun);color:#121417;border-color:var(--sun);box-shadow:none}
+.contact p{color:#c9d3ca}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><a class="logo" href="#top"><span class="stud"></span>iSprite</a><a class="l" href="#maps">Maps</a><a class="l" href="#animation">Animation</a><a class="l" href="#thumbnails">Thumbnails</a><a class="l" href="#systems">Systems</a><a class="l" href="#games">Games</a><a class="l" href="#contact">Contact</a></div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+ <div class="top">
+  <div>
+   <h1>Roblox maps, animation and thumbnails, built fast</h1>
+   <p class="lead">I'm iSprite, a solo Roblox developer with two live games and a Shorts channel animated in Blender. Everything here is my own work, from shipped games.</p>
+  </div>
+  <div class="stats">
+   <div class="stat"><b>2</b><span>live Roblox games</span></div>
+   <div class="stat"><b>8 biomes</b><span>built for Snap a Photo for Animals</span></div>
+   <div class="stat"><b>64</b><span>rigged, animated animals at launch</span></div>
+   <div class="stat"><b>225k</b><span>views in 28 days on my Blender-animated Shorts</span></div>
+  </div>
+ </div>
+ <div class="pick">
+  <p>Hiring for one thing? Jump straight to it:</p>
+  <div class="doors">
+   <a class="door" href="#maps"><img src="img/snap-pens.webp" alt=""><div><b>Maps and environments</b><span>from $60 per zone</span></div></a>
+   <a class="door" href="#animation"><img src="img/short-scarecrows.webp" alt="" style="object-position:top"><div><b>Character animation</b><span>from $60 per animation</span></div></a>
+   <a class="door" href="#thumbnails"><img src="img/sto-thumb-hero.webp" alt=""><div><b>Thumbnails and icons</b><span>from $30 each</span></div></a>
+   <a class="door" href="#systems"><img src="img/snap-reveal.webp" alt=""><div><b>Game systems</b><span>from $250</span></div></a>
+  </div>
+ </div>
+</div></header>
+
+<section class="band skill" id="maps"><div class="wrap">
+ <div class="shead"><h2>Maps and environments</h2><div class="p">from $60 per zone</div></div>
+ <p class="intro">Simulator worlds, hubs and themed zones with clear play areas and dense, readable decoration. I build with reused meshes and a low part count, then test the worst case on a phone.</p>
+ <ul class="facts"><li>8 themed biomes in one game</li><li>13 to 18 ms a frame with every pen full</li><li>Modular building kits</li><li>Phone-tested</li></ul>
+ <div class="grid g-map">
+  <figure><img src="img/snap-pens.webp" alt="Bright toy-brick park with animal pens and decoration" loading="lazy"><figcaption>Snap a Photo for Animals: biome with pens and edge decoration</figcaption></figure>
+  <figure><img src="img/snap-update.webp" alt="Spawn hub with update board and free chest" loading="lazy"><figcaption>Spawn hub</figcaption></figure>
+  <figure class="fit"><img src="img/lobby-kit.webp" alt="Lobby entrance building kit pieces" loading="lazy"><figcaption>Modular building kit (SMASH the Office)</figcaption></figure>
+  <figure class="fit"><img src="img/sto-mailroom.webp" alt="Breakable mailroom props" loading="lazy"><figcaption>Breakable props set</figcaption></figure>
+  <figure><img src="img/snap-egg.webp" alt="Giant egg growing and shaking in the hub before it hatches" loading="lazy"><figcaption>In-world egg hatch moment</figcaption></figure>
+ </div>
+ <p class="send">Hiring a builder? Share this section: <code>#maps</code></p>
+</div></section>
+
+<section class="band skill alt" id="animation" style="background:var(--soft)"><div class="wrap">
+ <div class="shead"><h2>Character and trailer animation</h2><div class="p">from $60 per animation · trailers quoted per shot</div></div>
+ <p class="intro">I animate blocky Roblox characters and creatures in Blender: acting, camera work and timing to voice or music. My Shorts channel, iSprite, is made this way, and its Shorts reach tens of thousands of viewers each.</p>
+ <ul class="facts"><li>225k views in 28 days</li><li>Lip sync and facial expressions</li><li>Camera moves timed to the beat</li><li>Exported to Roblox Studio</li></ul>
+ <h3 class="sub">Story Shorts (Blender, Roblox style)</h3>
+ <div class="grid g-anim">
+  <figure><img src="img/short-scarecrows.webp" alt="Kid half-turned into a scarecrow, stitched face" loading="lazy"><figcaption>Kids Who Stand Still Become SCARECROWS · 29k views</figcaption></figure>
+  <figure><img src="img/short-zero.webp" alt="Kid being erased into paper scraps at a school desk" loading="lazy"><figcaption>A Zero ERASES You · 29k views</figcaption></figure>
+  <figure><img src="img/short-awake.webp" alt="Kid wrapped in glowing Christmas lights" loading="lazy"><figcaption>Christmas Lights Wrap Up Anyone AWAKE · 28k views</figcaption></figure>
+ </div>
+ <p style="margin-top:14px"><a class="btn" href="https://www.youtube.com/@ispritestudio/shorts">Watch them on YouTube</a></p>
+ <h3 class="sub">Game animation: creatures and loops</h3>
+ <div class="grid g-loop">
+  <figure><img src="img/mammoth-walk.gif" alt="Voxel mammoth walk cycle" loading="lazy"><figcaption>Walk cycle</figcaption></figure>
+  <figure><img src="img/mammoth-celebrate.gif" alt="Mammoth celebrate animation" loading="lazy"><figcaption>Celebrate</figcaption></figure>
+  <figure><img src="img/baby-breakfree.gif" alt="Baby mammoth breaking out of ice" loading="lazy"><figcaption>Break free from ice</figcaption></figure>
+  <figure><img src="img/sleigh-dragon.webp" alt="Star sleigh dragon" loading="lazy"><figcaption>Festive dragon</figcaption></figure>
+  <figure class="wide"><img src="img/mammoth-stills.webp" alt="Mammoth pose sheet: idle, walk, frozen" loading="lazy" style="aspect-ratio:16/10"><figcaption>Pose sheet</figcaption></figure>
+  <figure class="wide"><video src="img/galaxy-variants.mp4" autoplay muted loop playsinline aria-label="Animated galaxy and celestial skins"></video><figcaption>Animated galaxy and celestial skins</figcaption></figure>
+ </div>
+ <p class="send">Hiring an animator? Share this section: <code>#animation</code></p>
+</div></section>
+
+<section class="band skill" id="thumbnails"><div class="wrap">
+ <div class="shead"><h2>Thumbnails and icons</h2><div class="p">from $30 each</div></div>
+ <p class="intro">Built for the click at phone size: one clear moment, one focal point, readable at a glance. I test them against click-through in the Creator Dashboard.</p>
+ <div class="thumbs">
+  <img src="img/sto-thumb-hero.webp" alt="SMASH the Office thumbnail: player smashing a desk" loading="lazy">
+  <img src="img/sto-thumb-boss.webp" alt="SMASH the Office thumbnail: boss hit" loading="lazy">
+  <img class="ic" src="img/snap-icon.webp" alt="Snap a Photo for Animals game icon" loading="lazy">
+ </div>
+</div></section>
+
+<section class="band skill alt" id="systems" style="background:var(--soft)"><div class="wrap">
+ <div class="shead"><h2>Game systems and live fixes</h2><div class="p">from $250 · funnel fix from $150</div></div>
+ <p class="intro">Shops, Robux passes and developer products, DataStore saves with session locking, eggs with shown odds, luck and rebirths, with money logic kept server-side. I add onboarding funnels and fix where new players quit.</p>
+ <ul class="facts"><li>37% → 88% through onboarding after one same-day fix</li><li>200 ms → 13–18 ms a frame</li><li>Server-side purchases</li></ul>
+ <div class="grid g-sys">
+  <figure><img src="img/snap-dice.webp" alt="Dice luck multiplier" loading="lazy"><figcaption>Dice luck with shown odds</figcaption></figure>
+  <figure><img src="img/snap-shop.webp" alt="Shop with odds on every egg" loading="lazy"><figcaption>Shop</figcaption></figure>
+  <figure><img src="img/snap-rebirth.webp" alt="Rebirth shop panel" loading="lazy"><figcaption>Rebirth shop</figcaption></figure>
+  <figure><img src="img/snap-reveal.webp" alt="Epic catch reveal screen" loading="lazy"><figcaption>Catch reveal</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="band" id="games"><div class="wrap">
+ <h2>Live games</h2>
+ <div class="games">
+  <div class="game"><img src="img/snap-variants.webp" alt="Gold, rainbow and galaxy animal variants" loading="lazy"><div>
+   <h3>Snap a Photo for Animals</h3>
+   <ul><li>Idea to public game in 4 days (5 Dec 2026)</li><li>8 biomes, 64 animals, 10 modelled cameras</li><li>Luck, eggs, rebirths, codes, invites, offline earnings</li></ul>
+   <a class="btn" href="https://www.roblox.com/games/83850820763214">Play on Roblox</a>
+  </div></div>
+  <div class="game"><img src="img/sto-thumb-boss.webp" alt="SMASH the Office boss fight" loading="lazy"><div>
+   <h3>SMASH the Office</h3>
+   <ul><li>Office destruction, public since 26 Nov 2026</li><li>Boss floors, crate weapons, power ratings</li><li>Bosses, weapons and props modelled and animated in Blender</li></ul>
+   <a class="btn" href="https://www.roblox.com/games/126425499495022">Play on Roblox</a>
+  </div></div>
+ </div>
+</div></section>
+
+<section class="band" id="how" style="background:var(--soft)"><div class="wrap how">
+ <div>
+  <h2>How I work</h2>
+  <p>I work with an AI-assisted pipeline: Claude connected to Roblox Studio and Blender handles much of the scripting and setup, and I direct it, review it and test everything myself. That's why I'm fast. If your project doesn't allow AI tools, tell me first and I'll say whether I can fit it.</p>
+  <p>Every job gets the checks I use on my own games: phone and tablet tests, a worst-case performance test and a fresh-save new-player run.</p>
+  <p>Payment in USD or Robux. 50% upfront, 50% on delivery.</p>
+ </div>
+ <ol class="steps">
+  <li><div><b>Brief and fixed price</b><br>You send the scope and references. I reply with a price and dates.</div></li>
+  <li><div><b>First slice in 2 to 4 days</b><br>One finished zone, animation or system for your feedback before I build the rest.</div></li>
+  <li><div><b>Finish and hand over</b><br>Delivered into your place or as files, with short notes on how it works.</div></li>
+  <li><div><b>Small fixes included</b><br>Bugs in what I built get fixed for free for two weeks.</div></li>
+ </ol>
+</div></section>
+
+<footer class="band contact" id="contact"><div class="wrap">
+ <h2>Tell me what you're building</h2>
+ <p>Send your scope, references and deadline, and I'll reply with a fixed price. Fastest on Discord: <b style="color:#fff">isprite</b></p>
+ <div class="row"><a class="btn y" href="https://www.roblox.com/users/profile?username=ispritehd">Roblox: ispritehd</a><a class="btn" href="https://www.youtube.com/@ispritestudio">YouTube: @ispritestudio</a><a class="btn" href="https://www.roblox.com/games/83850820763214">Snap a Photo for Animals</a><a class="btn" href="https://www.roblox.com/games/126425499495022">SMASH the Office</a></div>
+ <p style="margin-top:22px;font-size:14px">Games published under the iSprite Studio group on Roblox.</p>
+</div></footer>
+</body>
+</html>
