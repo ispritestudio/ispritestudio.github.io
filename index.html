@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iSprite Roblox Portfolio</title>
-<meta name="claude:search" content="A freelance Roblox developer portfolio for iSprite, organised by skill: maps and environments, character and trailer animation, thumbnails and icons, and game systems, each with prices, best work first, and two live games. A bright toy-brick styled page with galleries and contact links.">
+<meta name="claude:search" content="A freelance Roblox developer portfolio for iSprite, organised by skill: maps and environments (including a labelled map breakdown and a sci-fi hangar set), character and trailer animation (including an R15 sword set with a trailer), thumbnails and icons, and game systems, each with prices, best work first, and two live games. A bright toy-brick styled page with galleries and contact links.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -76,6 +76,12 @@ nav a.l{color:var(--ink);text-decoration:none;font-weight:600;padding:8px 0}
 .g-sys{grid-template-columns:repeat(4,minmax(0,1fr))}
 .g-sys img{aspect-ratio:16/10}
 .sub{font:600 18px Fredoka,sans-serif;margin:26px 0 0}
+.g-one{grid-template-columns:minmax(0,1fr)}.g-one video{aspect-ratio:16/9;object-fit:contain;background:#000}
+.g-two{grid-template-columns:repeat(2,minmax(0,1fr))}.g-two img,.g-two video{aspect-ratio:16/9;object-fit:contain;background:#000}
+.g-six{grid-template-columns:repeat(3,minmax(0,1fr))}.g-six video{aspect-ratio:16/9;object-fit:cover}
+.vl{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 0;font-size:14px;font-weight:700}
+.note{font-size:14px;color:var(--mute);margin:8px 0 0;max-width:72ch}
+@media(max-width:760px){.g-two{grid-template-columns:1fr}.g-six{grid-template-columns:1fr 1fr}}
 .send{margin-top:18px;font-size:14px;color:var(--mute)}
 .send code{background:var(--soft);padding:2px 8px;border-radius:6px;font-weight:700;color:var(--ink)}
 @media(max-width:760px){.g-map{grid-template-columns:1fr 1fr;grid-template-rows:none}.g-map figure:first-child{grid-column:span 2;grid-row:auto}.g-map figure:first-child img{height:auto}.g-anim{grid-template-columns:1fr 1fr}.g-loop,.g-sys{grid-template-columns:1fr 1fr}}
@@ -144,6 +150,22 @@ nav a.l{color:var(--ink);text-decoration:none;font-weight:600;padding:8px 0}
   <figure class="fit"><img src="img/sto-mailroom.webp" alt="Breakable mailroom props" loading="lazy"><figcaption>Breakable props set</figcaption></figure>
   <figure><img src="img/snap-egg.webp" alt="Giant egg growing and shaking in the hub before it hatches" loading="lazy"><figcaption>In-world egg hatch moment</figcaption></figure>
  </div>
+ <h3 class="sub">Snap a Photo for Animals: map breakdown</h3>
+ <div class="grid g-one">
+  <figure><video src="media/snap-flythrough-16x9.mp4#t=0.1" controls preload="metadata" playsinline aria-label="Camera flythrough of the Snap a Photo for Animals map"></video><figcaption>Flythrough of the live map across its biomes</figcaption></figure>
+ </div>
+ <div class="grid g-two">
+  <figure><img src="media/snap-topdown.jpg" alt="Labelled top-down view of the whole map with each biome named" loading="lazy"><figcaption>Top-down layout with every biome labelled</figcaption></figure>
+  <figure><video src="media/snap-before-after-wipe-16x9.mp4#t=0.1" controls muted preload="metadata" playsinline aria-label="Wipe between the map with and without decoration"></video><figcaption>Before and after: gameplay parts only, then the full decoration pass</figcaption></figure>
+  <figure><img src="media/snap-before-after.jpg" alt="Split image of the same view without and with decoration" loading="lazy"><figcaption>2,159 gameplay parts, 11,366 decoration parts</figcaption></figure>
+  <figure><img src="media/snap-performance.jpg" alt="Performance comparison card for the map" loading="lazy"><figcaption>Performance proof: render CPU 20 ms down to 8 ms after optimising</figcaption></figure>
+ </div>
+ <p class="vl">Vertical 9:16: <a href="media/snap-flythrough-9x16.mp4">flythrough</a><a href="media/snap-before-after-wipe-9x16.mp4">before/after wipe</a><a href="media/snap-topdown-vertical.jpg">top-down</a><a href="media/snap-before-after-vertical.jpg">before/after still</a></p>
+ <h3 class="sub">Hangar 9: sci-fi set built for shots</h3>
+ <div class="grid g-two">
+  <figure><img src="media/hangar9-wide.jpg" alt="Wide shot of a sci-fi hangar with a shuttle-style ship, crane and work lights" loading="lazy"><figcaption>Wide: hangar bay, crane, fuel lines and work lights</figcaption></figure>
+  <figure><img src="media/hangar9-ship.jpg" alt="Close shot of a shuttle-style orbiter under repair" loading="lazy"><figcaption>Shuttle-style orbiter under repair, modelled on real spacecraft</figcaption></figure>
+ </div>
  <p class="send">Hiring a builder? Share this section: <code>#maps</code></p>
 </div></section>
 
@@ -151,6 +173,23 @@ nav a.l{color:var(--ink);text-decoration:none;font-weight:600;padding:8px 0}
  <div class="shead"><h2>Character and trailer animation</h2><div class="p">from $60 per animation · trailers quoted per shot</div></div>
  <p class="intro">I animate blocky Roblox characters and creatures in Blender: acting, camera work and timing to voice or music. My Shorts channel, iSprite, is made this way, and its Shorts reach tens of thousands of viewers each.</p>
  <ul class="facts"><li>225k views in 28 days</li><li>Lip sync and facial expressions</li><li>Camera moves timed to the beat</li><li>Exported to Roblox Studio</li></ul>
+ <h3 class="sub">R15 sword set on the stock Roblox rig</h3>
+ <div class="grid g-one">
+  <figure><video src="media/hangar9-trailer-16x9.mp4#t=0.1" controls preload="metadata" playsinline aria-label="Hangar 9 trailer with the R15 sword set"></video><figcaption>Hangar 9 trailer: the sword set in the sci-fi set, with original music</figcaption></figure>
+ </div>
+ <div class="grid g-two">
+  <figure><video src="media/sword-set-reel-16x9.mp4#t=0.1" controls preload="metadata" playsinline aria-label="R15 sword set reel"></video><figcaption>Sword set reel</figcaption></figure>
+  <figure><video src="media/blocking-vs-final-16x9.mp4#t=0.1" controls preload="metadata" playsinline aria-label="Blocking pass beside the final sword swing"></video><figcaption>Blocking vs final: sword swing</figcaption></figure>
+ </div>
+ <div class="grid g-six">
+  <figure><video src="media/loop-idle.mp4" autoplay muted loop playsinline aria-label="Idle loop"></video><figcaption>Idle</figcaption></figure>
+  <figure><video src="media/loop-walk.mp4" autoplay muted loop playsinline aria-label="Walk loop"></video><figcaption>Walk</figcaption></figure>
+  <figure><video src="media/loop-run.mp4" autoplay muted loop playsinline aria-label="Run loop"></video><figcaption>Run</figcaption></figure>
+  <figure><video src="media/loop-jump.mp4" autoplay muted loop playsinline aria-label="Jump loop"></video><figcaption>Jump</figcaption></figure>
+  <figure><video src="media/loop-sword-swing.mp4" autoplay muted loop playsinline aria-label="Sword swing loop"></video><figcaption>Sword swing</figcaption></figure>
+  <figure><video src="media/loop-hit-reaction.mp4" autoplay muted loop playsinline aria-label="Hit reaction loop"></video><figcaption>Hit reaction</figcaption></figure>
+ </div>
+ <p class="vl">Vertical 9:16: <a href="media/hangar9-trailer-9x16.mp4">trailer</a><a href="media/sword-set-reel-9x16.mp4">reel</a><a href="media/blocking-vs-final-9x16.mp4">blocking vs final</a></p>
  <h3 class="sub">Story Shorts (Blender, Roblox style)</h3>
  <div class="grid g-anim">
   <figure><img src="img/short-scarecrows.webp" alt="Kid half-turned into a scarecrow, stitched face" loading="lazy"><figcaption>Kids Who Stand Still Become SCARECROWS · 29k views</figcaption></figure>
